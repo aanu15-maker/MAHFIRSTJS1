@@ -1,4 +1,7 @@
 {
+  "scripts": {
+    "start": "python3 MAHFIRSTTORCHPROJECT.py"
+  },
   "dependencies": {
     "prompt-sync": "^4.2.0"
   }
